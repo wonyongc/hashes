@@ -1,0 +1,19 @@
+OpenTimestamps commitment manifest
+Created: 2026-12-08T11:07:43Z
+
+SHA-256 digests (binding is by digest; labels are positional):
+
+4f9d4d976975b0583c5f356280fe25d46af2fdbdec318518a5fab84ddc51e18c  document-01
+b1ec56f0f80324b5fd1463ad6ae798ec96ce541b0ec9394e1b2b3deabe479fcd  document-02
+198fa4b36bd20e6951d063e4286a9b4b88ddaa241395d80a41904213420db3d9  document-03
+f433d0733ce0e8b3e482f6436431539178a6163bc23a95afbd10f2e8bc9625d1  document-04
+
+Source repository commit (git, SHA-256 object format):
+623d3e7cb5d52dc4a4b905cf8212aeb00c219b66b03ca322bacf5bb93974d270
+
+Each document-NN.md.ots file in this repository is an OpenTimestamps proof
+for the document with the corresponding digest. MANIFEST.txt.ots is the
+proof for this manifest. The source documents are published separately, at
+which point verification is by digest: recompute SHA-256 of each published
+document and match against this list, and verify the .ots proofs against the
+Bitcoin blockchain with the OpenTimestamps tools.
